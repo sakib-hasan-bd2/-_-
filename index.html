@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>১৫ বছর পূর্তি | অতিথি কার্ড</title>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>আপনার অতিথি কার্ড বানান</h1>
+    <p>বিশ্বাস যুব ও সমাজ কল্যাণ সংস্থা</p>
+  </header>
+  <main>
+    <section class="controls">
+      <label for="photo">ছবি</label>
+      <input id="photo" type="file" accept="image/*">
+      <label for="name">নাম</label>
+      <input id="name" type="text" maxlength="50" autocomplete="name" placeholder="আপনার নাম লিখুন">
+      <label for="title">পদবি / ডেজিগনেশন</label>
+      <input id="title" type="text" maxlength="70" placeholder="যেমন: চেয়ারম্যান">
+      <label for="zoom">ছবি ছোট-বড় করুন</label>
+      <input id="zoom" type="range" min="1" max="3" step="0.01" value="1">
+      <button id="download" type="button">কার্ড ডাউনলোড করুন</button>
+      <p id="status" role="status"></p>
+    </section>
+    <figure>
+      <canvas id="card" aria-label="কার্ডের প্রিভিউ"></canvas>
+      <figcaption>ছবি সরাতে কার্ডের ওপর আঙুল দিয়ে টানুন।</figcaption>
+    </figure>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
